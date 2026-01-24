@@ -122,6 +122,7 @@ margin-left: auto;
 
 .hero-section {
     background: #2e2f42;
+    padding: 188px 0;
 }
 
 .hero-title {
@@ -131,7 +132,6 @@ margin-left: auto;
     letter-spacing: 0.02em;
     text-align: center;
     color: #ffffff;
-    padding-top: 68px;
     margin: 0 auto 48px auto;
     max-width: 496px;
 
@@ -150,9 +150,7 @@ margin-left: auto;
     border: none;
     width: 169px;
     height: 56px;
-    margin: 0 auto 68px auto;
-    
-
+    margin: 0 auto 0 auto;
 }
 
 .hero-button:hover,
@@ -211,6 +209,12 @@ margin-left: auto;
     background: #f4f4fd;
 }
 
+.team-container {
+    display: flex;
+    align-items: center;
+    column-gap: 24px;
+}
+
 .team-title {
     font-weight: 700;
     font-size: 36px;
@@ -218,10 +222,17 @@ margin-left: auto;
     letter-spacing: 0.02em;
     text-align: center;
     color: #2e2f42;
+    margin-bottom: 72px;
 }
 
 .team-list {
     background-color: #ffffff;
+    box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+    border-radius: 0 0 4px 4px;
+    padding: 0px 0px 32px;
+    width: 264px;
+    height: 380px;
+    ;
 }
 
 .team-name {
@@ -230,6 +241,8 @@ margin-left: auto;
     line-height: 1.2;
     letter-spacing: 0.02em;
     text-align: center;
+    margin-top: 32px;
+    margin-bottom: 8px;
 }
 
 .team-role {
@@ -249,6 +262,14 @@ margin-left: auto;
     line-height: 1.11;
     letter-spacing: 0.02em;
     text-align: center;
+    margin-bottom: 72px;
+}
+
+.portfolio-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px 24px;
+    
 }
 
 .portfolio-product {
@@ -256,6 +277,9 @@ margin-left: auto;
     font-size: 20px;
     line-height: 1.2;
     letter-spacing: 0.02em;
+    margin-top: 32px;
+    margin-bottom: 8px;
+    
 }
 
 .portfolio-projects {
@@ -263,6 +287,7 @@ margin-left: auto;
     line-height: 1.5;
     letter-spacing: 0.02em;
     color: #434455;
+    
 }
 
 /* #endregion portfolio styles */
