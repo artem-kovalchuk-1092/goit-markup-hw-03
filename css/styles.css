@@ -227,7 +227,6 @@ margin-left: auto;
 
 .team-list {
     background-color: #ffffff;
-    box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
     border-radius: 0 0 4px 4px;
     padding: 0px 0px 32px;
     width: 264px;
@@ -308,7 +307,13 @@ margin-left: auto;
     background-color: #2e2f42;
 }
 
+.footer-container {
+    padding: 100px 0;
+    margin-left: 156px;
+    max-width: 264px;
+}
 .footer-logo {
+    display: block;
     font-family: 'Raleway', sans-serif;
     font-weight: 700;
     font-size: 18px;
@@ -316,6 +321,7 @@ margin-left: auto;
     letter-spacing: 0.03em;
     text-transform: uppercase;
     color: #f4f4fd;
+    margin-bottom: 17.5px;
 }
 
 .footer-text {
