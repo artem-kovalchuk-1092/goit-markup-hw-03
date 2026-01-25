@@ -183,7 +183,7 @@ margin-left: auto;
 
 .about-list {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 24px;
 }
 .about-list-item {
