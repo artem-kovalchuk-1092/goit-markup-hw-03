@@ -186,6 +186,9 @@ margin-left: auto;
     align-items: center;
     gap: 24px;
 }
+.about-list-item {
+    max-width: 264px;
+}
 .about-title {
     font-weight: 500;
     font-size: 20px;
@@ -228,7 +231,7 @@ margin-left: auto;
     background-color: #ffffff;
     border-radius: 0 0 4px 4px;
     padding: 0px 0px 32px;
-    width: 264px;
+    max-width: 264px;
 
     ;
 }
@@ -273,6 +276,9 @@ margin-left: auto;
     
 }
 
+.portfolio-list {
+    max-width: 360px;
+}
 .portfolio-product {
     font-weight: 500;
     font-size: 20px;
@@ -302,12 +308,13 @@ margin-left: auto;
 /* #region footer styles */
 .footer-block {
     background-color: #2e2f42;
+    padding: 100px 0;
 }
 
 .footer-container {
     display: flex;
     flex-direction: column;
-    padding: 100px 0;
+
    
     
 }
